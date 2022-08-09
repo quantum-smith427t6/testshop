@@ -40,7 +40,7 @@ Coming soon
 | [dokun-ui](external/dokun-ui)                                      | n/a                | graphical user interface                                               | :heavy_check_mark:                  |
 | [libuv](https://github.com/libuv/libuv)                            | ?                  | networking, child process and file system                              | :heavy_check_mark:                  |
 | [raft](https://github.com/willemt/raft)                            | ?                  | consensus mechanism                                                    | :heavy_check_mark:                  |
-| [stduuid](https://github.com/mariusbancila/stduuid)                | ?                  | order number generation                                                | :grey_question:                     |
+| [stduuid](https://github.com/mariusbancila/stduuid)                | ?                  | order number generation                                                | :heavy_check_mark:                  |
 
 ### Compiling neroshop from source
 **0. Clone neroshop**
@@ -93,7 +93,7 @@ git clone --recurse-submodules https://github.com/nlohmann/json.git
 #git clone --recurse-submodules https://github.com/curl/curl.git
 #git clone --recurse-submodules https://github.com/libuv/libuv.git
 git clone --recurse-submodules https://github.com/willemt/raft.git
-#git clone --recurse-submodules https://github.com/mariusbancila/stduuid.git
+git clone --recurse-submodules https://github.com/mariusbancila/stduuid.git
 cd ../
 ```
 
@@ -173,7 +173,7 @@ To build for [Android](https://www.android.com/) (requires [Android NDK](https:/
 [//]: # (./clean.sh)
 [//]: # (rm -rf external/dokun-ui/CMakeFiles; rm -rf external/dokun-ui/CMakeCache.txt; rm -rf external/dokun-ui/cmake_install.cmake; rm -rf external/dokun-ui/Makefile)
 [//]: # (git checkout -b test)
-[//]: # (git add .gitignore .gitmodules cmake/ CMakeLists.txt external/ include/ premake5.lua readme.md res/neroshop-logo.png res/wallets src/ test/)
+[//]: # (git add .gitignore .gitmodules cmake/ CMakeLists.txt external/ include/ premake5.lua README.md res/neroshop-logo.png res/wallets src/ test/)
 [//]: # (git commit -m"Testing")
 [//]: # (git push -u origin test)
 [//]: # (https://git.slipfox.xyz/larteyoh/testshop/settings => Mirror Settings => Synchronize Now)
